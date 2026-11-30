@@ -39,6 +39,7 @@
       "docker-desktop"
       "nikitabobko/tap/aerospace"
       "postico"
+      "windows-app"
     ];
   };
 
