@@ -52,8 +52,14 @@
             enable = true;
             settings.nix.flake.autoArchive = true; # Auto-fetch flake inputs
           };
-          oxlint.enable = true;
-          ruff.enable = true;
+          oxlint = {
+            enable = true;
+            package = pkgs.unstable.oxlint;
+          };
+          ruff = {
+            enable = true;
+            package = pkgs.unstable.ruff;
+          };
           rust_analyzer = {
             enable = true;
             installCargo = false;
@@ -66,7 +72,10 @@
           terraformls.enable = true;
           texlab.enable = true;
           ts_ls.enable = true;
-          ty.enable = true;
+          ty = {
+            enable = true;
+            package = pkgs.unstable.ty;
+          };
         };
 
         keymaps = {

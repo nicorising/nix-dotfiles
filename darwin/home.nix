@@ -10,7 +10,7 @@
     homeDirectory = "/Users/nrising";
 
     packages = with pkgs; [
-      awscli2
+      unstable.awscli2
       postgresql_16
       ssm-session-manager-plugin
     ];

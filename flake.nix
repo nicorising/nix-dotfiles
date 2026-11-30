@@ -3,6 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
+    nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
     home-manager = {
       url = "github:nix-community/home-manager/master";
@@ -24,17 +25,26 @@
 
   outputs =
     {
-      home-manager,
-      mac-app-util,
       nixpkgs,
+      nixpkgs-unstable,
+      home-manager,
       nixvim,
       nix-darwin,
+      mac-app-util,
       ...
     }:
 
     let
       commonModule = {
         nixpkgs.config.allowUnfree = true;
+        nixpkgs.overlays = [
+          (final: prev: {
+            unstable = import nixpkgs-unstable {
+              inherit (prev.stdenv.hostPlatform) system;
+              config.allowUnfree = true;
+            };
+          })
+        ];
 
         home-manager = {
           useGlobalPkgs = true;

@@ -17,35 +17,35 @@
   ];
 
   home.packages = with pkgs; [
-    claude-code # Claude code
+    unstable.claude-code # Claude code
     clippy # Rust linter
     fastfetch # System information display
     fd # File finder
     ffmpeg # Image processing
     gettext # Environment variable substitution in files
-    gh # GitHub CLI
+    unstable.gh # GitHub CLI
     imagemagick # Image conversion
     jq # CLI JSON processor
     ncdu # Disk storage utility
     nil # Nix language server
     nixfmt # Nix formatter
     nodejs # Node.js
-    osv-scanner
-    oxfmt
-    oxlint
+    unstable.osv-scanner
+    unstable.oxfmt
+    unstable.oxlint
     pre-commit # Git pre-commit hook manager
     ripgrep # Search tool
-    ruff # Python linter/formatter
+    unstable.ruff # Python linter/formatter
     rust-analyzer # Rust language server
     rustc # Rust compiler
     rustfmt # Rust formatter
     shfmt # Shell formatter
-    terraform # Infrastructure-as-code tool
+    unstable.terraform # Infrastructure-as-code tool
     tldr # Quick manuals
     tree-sitter # Parser generator tool
-    ty # Python type checker
+    unstable.ty # Python type checker
     unzip # Unzip utility
-    uv # Python package manager
+    unstable.uv # Python package manager
     zip # Zip file tools
   ];
 

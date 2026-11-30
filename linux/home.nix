@@ -54,7 +54,7 @@ in
       alsa-utils # Advanced Linux Sound Architecture
       arduino # Electronics prototyping
       awww # Wallpaper manager
-      bitwarden-desktop # Password manager
+      unstable.bitwarden-desktop # Password manager
       bluez
       bluez-tools
       brightnessctl # CLI screen brightness control
@@ -65,7 +65,7 @@ in
       clojure # Clojure
       cloudflared # Cloudflare services
       dig # DNS lookup tool
-      discord
+      unstable.discord
       extremetuxracer
       gcc # Compilers
       gnumake # Make
@@ -77,7 +77,7 @@ in
       nerd-fonts.noto # Nerd fonts
       networkmanagerapplet # GUI for advanced network settings
       obs-studio # Video recording
-      opentofu # Infrastructure as code
+      unstable.opentofu # Infrastructure as code
       pamixer
       pandoc # File converter
       parted # Disk formatting
@@ -85,15 +85,14 @@ in
       platformio # IoT development
       playerctl # CLI media player control
       popsicle # USB flasher
-      postman # API testing tool
       prismlauncher # Minecraft launcher
       rainfrog # PostgreSQL TUI
       rustc # Rust compiler
-      signal-desktop
+      unstable.signal-desktop
       sl # Steam locomotive
-      slack
+      unstable.slack
       socat # Data relay tool
-      spotify # Spotify
+      unstable.spotify # Spotify
       steam # Steam
       super-slicer-beta # 3D printing
       tex-fmt # LaTeX formatter
@@ -109,7 +108,6 @@ in
       websocat # CLI for WebSockets
       wev # Wayland event viewer
       wl-clipboard # Wayland clipboard CLI
-      zoom-us # Zoom
 
       (python3.withPackages (
         ps: with ps; [
