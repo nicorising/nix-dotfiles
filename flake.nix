@@ -9,7 +9,7 @@
 
     mac-app-util.url = "github:hraban/mac-app-util";
 
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
     nixvim = {
       url = "github:nix-community/nixvim/main";
