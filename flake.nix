@@ -2,14 +2,12 @@
   description = "My Nix configuration files";
 
   inputs = {
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
+
     home-manager = {
       url = "github:nix-community/home-manager/master";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    mac-app-util.url = "github:hraban/mac-app-util";
-
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
     nixvim = {
       url = "github:nix-community/nixvim/main";
@@ -20,6 +18,8 @@
       url = "github:nix-darwin/nix-darwin/master";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    mac-app-util.url = "github:hraban/mac-app-util";
   };
 
   outputs =
