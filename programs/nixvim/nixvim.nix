@@ -47,6 +47,10 @@
         servers = {
           clojure_lsp.enable = true;
           eslint.enable = true;
+          hls = {
+            enable = true;
+            installGhc = false;
+          };
           lua_ls.enable = true;
           nil_ls = {
             enable = true;
@@ -115,6 +119,7 @@
             css = [ "oxfmt" ];
             graphql = [ "oxfmt" ];
             handlebars = [ "oxfmt" ];
+            haskell = [ "ormolu" ];
             html = [ "oxfmt" ];
             javascript = [ "oxfmt" ];
             javascriptreact = [ "oxfmt" ];

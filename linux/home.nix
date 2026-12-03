@@ -58,6 +58,7 @@ in
       bluez
       bluez-tools
       brightnessctl # CLI screen brightness control
+      cabal-install # Haskell build tool
       capitaine-cursors-themed # Cursor theme
       cargo # Rust package manager
       (scaleApp chirp { GDK_DPI_SCALE = "1.5"; }) # Radio programming tool
@@ -68,7 +69,9 @@ in
       unstable.discord
       extremetuxracer
       gcc # Compilers
+      ghc # Haskell compiler
       gnumake # Make
+      haskell-language-server
       hyprshot # Screenshot tool
       inotify-tools # Tools for inotify
       killall # Process killing command
@@ -78,6 +81,7 @@ in
       networkmanagerapplet # GUI for advanced network settings
       obs-studio # Video recording
       unstable.opentofu # Infrastructure as code
+      ormolu # Haskell formatter
       pamixer
       pandoc # File converter
       parted # Disk formatting
