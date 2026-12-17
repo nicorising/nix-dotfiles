@@ -52,7 +52,6 @@ in
 
     packages = with pkgs; [
       alsa-utils # Advanced Linux Sound Architecture
-      arduino # Electronics prototyping
       awww # Wallpaper manager
       unstable.bitwarden-desktop # Password manager
       bluez
