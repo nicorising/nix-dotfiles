@@ -1,4 +1,9 @@
+{ pkgs, ... }:
 {
+  # Set scaling for XWayland apps
+  home.packages = [ pkgs.xrdb ];
+  xresources.properties."Xft.dpi" = 160;
+
   wayland.windowManager.hyprland = {
     enable = true;
     configType = "lua";

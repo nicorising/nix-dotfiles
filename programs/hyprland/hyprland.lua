@@ -5,6 +5,7 @@ hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
 
 hl.on("hyprland.start", function()
     hl.exec_cmd("hyprlock") -- Lock on start.
+    hl.exec_cmd("xrdb -merge ~/.Xresources")
     hl.exec_cmd("hyprctl setcursor 'Capitaine Cursors (Gruvbox)' 24")
     hl.exec_cmd("hyprland-wallpapers")
     hl.exec_cmd("waybar")
