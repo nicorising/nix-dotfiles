@@ -34,6 +34,7 @@ in
   imports = [
     ../home-common.nix
 
+    ../programs/antigravity.nix
     ../programs/fuzzel.nix
     ../programs/hypridle.nix
     ../programs/hyprland/hyprland.nix
@@ -52,7 +53,6 @@ in
 
     packages = with pkgs; [
       alsa-utils # Advanced Linux Sound Architecture
-      unstable.antigravity-hub
       awww # Wallpaper manager
       unstable.bitwarden-desktop # Password manager
       blender
