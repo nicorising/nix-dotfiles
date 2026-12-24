@@ -55,6 +55,7 @@ in
       unstable.antigravity-hub
       awww # Wallpaper manager
       unstable.bitwarden-desktop # Password manager
+      blender
       bluez
       bluez-tools
       brightnessctl # CLI screen brightness control
