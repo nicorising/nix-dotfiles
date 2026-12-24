@@ -8,6 +8,8 @@
     package = pkgs.unstable.antigravity-cli;
     mutableSettings = true;
 
+    settings.editorMode = "vim";
+
     mcpServers.blender = {
       command = "uvx";
       args = [ "mcp-for-blender" ];
