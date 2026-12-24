@@ -52,7 +52,7 @@ in
 
     packages = with pkgs; [
       alsa-utils # Advanced Linux Sound Architecture
-      antigravity-hub
+      unstable.antigravity-hub
       awww # Wallpaper manager
       unstable.bitwarden-desktop # Password manager
       bluez
