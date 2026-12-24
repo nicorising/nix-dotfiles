@@ -29,6 +29,7 @@
     ncdu # Disk storage utility
     nil # Nix language server
     nixfmt # Nix formatter
+    nvd # Nix version diff
     nodejs # Node.js
     unstable.osv-scanner
     unstable.oxfmt
