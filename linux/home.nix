@@ -80,6 +80,7 @@ in
       libreoffice
       nerd-fonts.noto # Nerd fonts
       networkmanagerapplet # GUI for advanced network settings
+      noto-fonts
       obs-studio # Video recording
       unstable.opentofu # Infrastructure as code
       ormolu # Haskell formatter
