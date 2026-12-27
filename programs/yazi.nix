@@ -11,5 +11,24 @@
       hash = "sha256-ctGclLIOVQIXSM+8RJL43hEx1C7ecxAgjPs7BzZHo4A=";
     };
     theme.flavor.dark = "gruvbox-dark";
+
+    keymap.mgr.prepend_keymap = [
+      {
+        on = [
+          "g"
+          "d"
+        ];
+        run = "cd ~/downloads";
+        desc = "Go to ~/downloads";
+      }
+      {
+        on = [
+          "g"
+          "c"
+        ];
+        run = "cd ~/.dotfiles";
+        desc = "Go to ~/.dotfiles";
+      }
+    ];
   };
 }
