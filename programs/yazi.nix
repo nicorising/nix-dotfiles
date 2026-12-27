@@ -12,6 +12,30 @@
     };
     theme.flavor.dark = "gruvbox-dark";
 
+    plugins = {
+      git = {
+        package = pkgs.yaziPlugins.git;
+        setup = true;
+      };
+      starship = {
+        package = pkgs.yaziPlugins.starship;
+        setup = true;
+      };
+    };
+
+    settings.plugin.prepend_fetchers = [
+      {
+        url = "*";
+        run = "git";
+        group = "git";
+      }
+      {
+        url = "*/";
+        run = "git";
+        group = "git";
+      }
+    ];
+
     keymap.mgr.prepend_keymap = [
       {
         on = [
