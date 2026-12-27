@@ -12,7 +12,7 @@ hl.on("hyprland.start", function()
 end)
 
 hl.bind("SUPER + Return", hl.dsp.exec_cmd("kitty"))
-hl.bind("SUPER + R", hl.dsp.exec_cmd("ranger"))
+hl.bind("SUPER + Y", hl.dsp.exec_cmd("kitty yazi"))
 hl.bind("SUPER + W", hl.dsp.exec_cmd("librewolf"))
 hl.bind("SUPER + S", hl.dsp.exec_cmd("signal-desktop"))
 hl.bind("SUPER + space", hl.dsp.exec_cmd("fuzzel"))

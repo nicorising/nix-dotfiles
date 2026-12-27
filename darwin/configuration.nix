@@ -3,7 +3,7 @@
 {
   system = {
     primaryUser = "nrising";
-    stateVersion = 6;
+    stateVersion = 7;
 
     defaults = {
       NSGlobalDomain = {

@@ -19,8 +19,6 @@
       url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    mac-app-util.url = "github:hraban/mac-app-util";
   };
 
   outputs =
@@ -30,7 +28,6 @@
       home-manager,
       nixvim,
       nix-darwin,
-      mac-app-util,
       ...
     }:
 
@@ -69,13 +66,7 @@
           ./darwin/configuration.nix
           commonModule
           home-manager.darwinModules.home-manager
-          mac-app-util.darwinModules.default
-          {
-            home-manager.users.nrising.imports = [
-              ./darwin/home.nix
-              mac-app-util.homeManagerModules.default
-            ];
-          }
+          { home-manager.users.nrising.imports = [ ./darwin/home.nix ]; }
         ];
       };
     };

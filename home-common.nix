@@ -10,9 +10,9 @@
     programs/git.nix
     programs/kitty.nix
     programs/nixvim/nixvim.nix
-    programs/ranger.nix
     programs/starship.nix
     programs/tmux.nix
+    programs/yazi.nix
     programs/zoxide.nix
   ];
 

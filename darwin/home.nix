@@ -17,7 +17,7 @@
 
     file.".aerospace.toml".source = ../programs/aerospace.toml;
 
-    stateVersion = "25.05";
+    stateVersion = "26.11";
   };
 
   programs = {

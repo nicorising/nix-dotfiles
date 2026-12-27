@@ -158,7 +158,7 @@ in
       size = 24;
     };
 
-    stateVersion = "25.05";
+    stateVersion = "26.11";
   };
 
   services = {
