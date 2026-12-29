@@ -45,10 +45,10 @@ in
 
         mpris = {
           player = "spotify";
-          format = ''<span font="${iconSize}" color="#83a598">󰝚</span> {artist} - {title}'';
+          format = ''<span font="${iconSize}" color="#83a598">󰝚</span> {title} - {artist}'';
           max-length = 50;
           format-stopped = "";
-          tooltip-format = "{title}\n{artist}\n{album}";
+          tooltip-format = "{title} - {artist} - {album}";
         };
 
         bluetooth = {
