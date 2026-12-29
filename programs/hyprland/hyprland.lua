@@ -8,7 +8,6 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("xrdb -merge ~/.Xresources")
     hl.exec_cmd("hyprctl setcursor 'Capitaine Cursors (Gruvbox)' 24")
     hl.exec_cmd("hyprland-wallpapers")
-    hl.exec_cmd("waybar")
 end)
 
 hl.bind("SUPER + Return", hl.dsp.exec_cmd("kitty"))
