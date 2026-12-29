@@ -66,9 +66,9 @@ in
           format-connected = colored colors.blue "󰂱";
           format-disabled = colored colors.gray "󰂲";
           tooltip-format = "{controller_alias}\t{controller_address}";
-          tooltip-format-connected = "{controller_alias}\t{controller_address}\n\n{device_enumerate}";
+          tooltip-format-connected = "{controller_alias}\t{controller_address}\n{device_enumerate}";
           tooltip-format-enumerate-connected = "{device_alias}\t{device_address}";
-          on-click = "bluetooth-menu";
+          on-click = "bzmenu -l fuzzel";
         };
 
         network = {

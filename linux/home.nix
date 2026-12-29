@@ -59,6 +59,7 @@ in
       bluez
       bluez-tools
       brightnessctl # CLI screen brightness control
+      bzmenu # Bluetooth menu
       cabal-install # Haskell build tool
       capitaine-cursors-themed # Cursor theme
       cargo # Rust package manager
@@ -140,7 +141,6 @@ in
       ))
 
       # Add custom scripts
-      (addScript "bluetooth-menu")
       (addScript "hyprland-wallpapers")
       (addScript "toggle-monitor-mirror")
     ];
