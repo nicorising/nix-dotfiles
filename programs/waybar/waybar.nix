@@ -23,6 +23,7 @@ in
           "network"
           "pulseaudio"
           "backlight"
+          "power-profiles-daemon"
           "battery"
           "clock"
           "group/tray-drawer"
@@ -123,6 +124,16 @@ in
           on-click = "hyprctl hyprsunset identity";
 
           tooltip = false;
+        };
+
+        power-profiles-daemon = {
+          format = ''<span font="${iconSize}">{icon}</span>'';
+          format-icons = {
+            performance = "<span color='#fb4934'>󰓅</span>";
+            balanced = "<span color='#fe8019'>󰾅</span>";
+            power-saver = "<span color='#8ec07c'>󰾆</span>";
+          };
+          tooltip-format = "Power profile: {profile}";
         };
 
         battery = {

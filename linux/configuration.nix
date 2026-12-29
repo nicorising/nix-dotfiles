@@ -59,9 +59,10 @@
     ];
   };
 
-  powerManagement.cpuFreqGovernor = "powersave";
-
   security.polkit.enable = true;
+
+  # Power management
+  services.power-profiles-daemon.enable = true;
 
   # Audio
   security.rtkit.enable = true;
