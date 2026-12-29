@@ -1,5 +1,16 @@
 let
-  iconSize = "12";
+  colors = {
+    fg = "#ebdbb2";
+    red = "#fb4934";
+    green = "#b8bb26";
+    yellow = "#fabd2f";
+    blue = "#83a598";
+    aqua = "#8ec07c";
+    orange = "#fe8019";
+    gray = "#928374";
+  };
+
+  colored = color: text: ''<span color="${color}">${text}</span>'';
 in
 {
   programs.waybar = {
@@ -45,16 +56,16 @@ in
 
         mpris = {
           player = "spotify";
-          format = ''<span font="${iconSize}" color="#83a598">󰝚</span> {title} - {artist}'';
+          format = "${colored colors.blue "󰝚"} {title} - {artist}";
           max-length = 50;
           format-stopped = "";
           tooltip-format = "{title} - {artist} - {album}";
         };
 
         bluetooth = {
-          format = "<span font='${iconSize}' color='#83a598'>󰂯</span>";
-          format-connected = "<span font='${iconSize}' color='#83a598'>󰂱</span>";
-          format-disabled = "<span font='${iconSize}' color='#928374'>󰂲</span>";
+          format = colored colors.blue "󰂯";
+          format-connected = colored colors.blue "󰂱";
+          format-disabled = colored colors.gray "󰂲";
           tooltip-format = "{controller_alias}\t{controller_address}";
           tooltip-format-connected = "{controller_alias}\t{controller_address}\n\n{device_enumerate}";
           tooltip-format-enumerate-connected = "{device_alias}\t{device_address}";
@@ -76,8 +87,8 @@ in
         };
 
         pulseaudio = {
-          format = ''<span font="${iconSize}" color="#b8bb26">{icon}</span> {volume}%'';
-          format-muted = ''<span font="${iconSize}" color="#b8bb26">󰸈</span> {volume}%'';
+          format = "${colored colors.green "{icon}"} {volume}%";
+          format-muted = "${colored colors.green "󰸈"} {volume}%";
           format-icons = {
             default = [
               "󰕿"
@@ -99,7 +110,7 @@ in
         };
 
         backlight = {
-          format = ''<span font="${iconSize}" color="#fabd2f">{icon}</span> {percent}%'';
+          format = "${colored colors.yellow "{icon}"} {percent}%";
           format-icons = [
             "󰛩"
             "󱩎"
@@ -122,11 +133,11 @@ in
         };
 
         power-profiles-daemon = {
-          format = ''<span font="${iconSize}">{icon}</span>'';
+          format = "{icon}";
           format-icons = {
-            performance = "<span color='#fb4934'>󰓅</span>";
-            balanced = "<span color='#fe8019'>󰾅</span>";
-            power-saver = "<span color='#8ec07c'>󰾆</span>";
+            performance = colored colors.red "󰓅";
+            balanced = colored colors.orange "󰾅";
+            power-saver = colored colors.aqua "󰾆";
           };
           tooltip-format = "Power profile: {profile}";
         };
@@ -137,10 +148,10 @@ in
             critical = 10;
           };
           interval = 1;
-          format = ''<span font="${iconSize}" color="#8ec07c">{icon}</span> {capacity}%'';
-          format-charging = ''<span font="${iconSize}" color="#8ec07c">{icon}</span> {capacity}%'';
-          format-warning = ''<span font="${iconSize}" color="#fabd2f">{icon}</span> {capacity}%'';
-          format-critical = ''<span font="${iconSize}" color="#fb4934">{icon}</span> {capacity}%'';
+          format = "${colored colors.aqua "{icon}"} {capacity}%";
+          format-charging = "${colored colors.aqua "{icon}"} {capacity}%";
+          format-warning = "${colored colors.yellow "{icon}"} {capacity}%";
+          format-critical = "${colored colors.red "{icon}"} {capacity}%";
           format-icons = [
             "󰁺"
             "󰁻"
@@ -157,8 +168,8 @@ in
 
         clock = {
           interval = 1;
-          format = ''<span font="${iconSize}" color="#fe8019">󱑍</span> {:%H:%M}'';
-          format-alt = ''<span font="${iconSize}" color="#fe8019">󱑍</span> {:%m-%d-%Y %H:%M:%S}'';
+          format = "${colored colors.orange "󱑍"} {:%H:%M}";
+          format-alt = "${colored colors.orange "󱑍"} {:%m-%d-%Y %H:%M:%S}";
           tooltip-format = "<tt><small>{calendar}</small></tt>";
           calendar = {
             mode = "month";
@@ -166,11 +177,11 @@ in
             weeks-pos = "right";
             on-scroll = 1;
             format = {
-              months = "<span color='#fabd2f'><b>{}</b></span>";
-              days = "<span color='#ebdbb2'><b>{}</b></span>";
-              weeks = "<span color='#8ec07c'><b>W{}</b></span>";
-              weekdays = "<span color='#b8bb26'><b>{}</b></span>";
-              today = "<span color='#fb4934'><b><u>{}</u></b></span>";
+              days = colored colors.fg "<b>{}</b>";
+              weeks = colored colors.aqua "<b>W{}</b>";
+              months = colored colors.yellow "<b>{}</b>";
+              today = colored colors.red "<b><u>{}</u></b>";
+              weekdays = colored colors.green "<b>{}</b>";
             };
           };
         };
