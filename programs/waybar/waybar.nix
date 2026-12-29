@@ -16,7 +16,7 @@ in
         ];
 
         modules-center = [
-          "custom/spotify"
+          "mpris"
         ];
 
         modules-right = [
@@ -43,18 +43,12 @@ in
           };
         };
 
-        "custom/spotify" = {
-          exec = "playerctl --player=spotify metadata --format '{{ artist }} - {{ title }}'";
-          exec-if = "pgrep spotify && [ \"$(playerctl -p spotify status 2>/dev/null)\" = \"Playing\" ]";
-          interval = 1;
-
-          format = ''<span font="${iconSize}" color="#83a598">󰝚</span> {}'';
+        mpris = {
+          player = "spotify";
+          format = ''<span font="${iconSize}" color="#83a598">󰝚</span> {artist} - {title}'';
           max-length = 50;
-          escape = true;
-
-          on-click = "playerctl --player=spotify play-pause";
-          on-click-right = "playerctl --player=spotify next";
-          on-click-middle = "playerctl --player=spotify previous";
+          format-stopped = "";
+          tooltip-format = "{title}\n{artist}\n{album}";
         };
 
         bluetooth = {
