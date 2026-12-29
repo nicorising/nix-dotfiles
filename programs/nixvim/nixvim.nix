@@ -450,6 +450,12 @@
       }
       {
         mode = "n";
+        key = "<leader>gb";
+        action = "<cmd>Gitsigns blame<cr>";
+        options.desc = "Blame file";
+      }
+      {
+        mode = "n";
         key = "]c";
         action = "<cmd>Gitsigns nav_hunk next<cr>";
         options.desc = "Next Git hunk";
