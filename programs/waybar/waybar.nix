@@ -82,7 +82,7 @@ in
             "󰤨"
           ];
           tooltip-format = "{ifname}: {ipaddr}/{cidr}\nSignal: {signalStrength}%";
-          on-click = "nm-connection-editor";
+          on-click = "kitty nmtui";
         };
 
         pulseaudio = {
