@@ -35,6 +35,13 @@
           f'';
       };
     };
+
+    signing = {
+      format = "ssh";
+      key = "~/.ssh/git_ed25519.pub";
+      signByDefault = true;
+    };
+
   };
 
   home.packages = [ pkgs.git-absorb ];

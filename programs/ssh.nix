@@ -10,17 +10,9 @@
         IdentitiesOnly = true;
       };
 
-      "github.com" = {
-        HostName = "github.com";
+      "github.com gitlab.com" = {
         User = "git";
-        IdentityFile = "~/.ssh/github_ed25519";
-        IdentitiesOnly = true;
-      };
-
-      "gitlab.com" = {
-        HostName = "gitlab.com";
-        User = "git";
-        IdentityFile = "~/.ssh/gitlab_ed25519";
+        IdentityFile = "~/.ssh/git_ed25519";
         IdentitiesOnly = true;
       };
     };
