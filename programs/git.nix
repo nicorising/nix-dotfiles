@@ -13,7 +13,7 @@
 
       user = {
         name = "Nico Rising";
-        email = "nico@nicorising.com";
+        email = "nico@nicoris.ing";
       };
 
       alias = {
